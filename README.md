@@ -26,4 +26,4 @@ R · MATLAB / Psychtoolbox-3 · Python · Unreal Engine 5 · Meta Quest 3 · Eye
 
 ## Contact
 
-[Email](mailto:murat.kahramanli@std.izmirekonomi.edu.tr) · [LinkedIn](https://www.linkedin.com/in/murat-kahramanli)
+[Email](mailto:mkahramanli115@gmail.com) · [LinkedIn](https://www.linkedin.com/in/murat-kahramanli)
